@@ -336,6 +336,7 @@
 - [Game Talks](https://github.com/hzoo/awesome-gametalks)
 - [Godot](https://github.com/Calinou/awesome-godot) - Game engine.
 - [Open Source Games](https://github.com/leereilly/games)
+- [Awesome Meccha Chameleon Hide Spots](https://github.com/zlc000190/awesome-meccha-chameleon-hide-spots) - Community-curated hiding spots, map references, and camouflage notes for the paint-based hide-and-seek game Meccha Chameleon.
 - [Unity](https://github.com/RyanNielson/awesome-unity) - Game engine.
 - [Chess](https://github.com/hkirat/awesome-chess)
 - [LÖVE](https://github.com/love2d-community/awesome-love2d) - Game engine.
